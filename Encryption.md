@@ -5,7 +5,7 @@ Disk encryption ensures that files are always stored on disk in an encrypted for
 ## Data encryption vs system encryption
 ### Data encryption
 
-Defined as encrypting only the user's data itself (often located within the \texttt{/home} directory or on removable media like a data DVD), data encryption is the simplest and least intrusive use of disk encryption but has some significant drawbacks.
+Defined as encrypting only the user's data itself (often located within the /home directory or on removable media like a data DVD), data encryption is the simplest and least intrusive use of disk encryption but has some significant drawbacks.
 
 In modern computing systems there are many background processes that may cache/store information about user data or parts of the data itself in non-encrypted areas of the hard drive like:
 * swap partions - potential remedies: disable swapping or use encrypted swap as well
@@ -23,6 +23,7 @@ Benefits:
 Disadvantages:
 * unlocking of the encrypted parts of the disk can no longer happen during or after user login; it must now happen at boot time
 
+***
 
 In practice there is not always a clear line between data encryption and system encryption and many different compromises and customized setups are possible.
 
