@@ -2,6 +2,7 @@
 
 Disk encryption ensures that files are always stored on disk in an encrypted form. The files only become available to the operating system and applications in readable form while the system is running and unlocked by a trusted user. An unauthorized person looking at the disk contents directly will only find garbled random-looking data instead of the actual files.
 
+# Data encryption vs system encryption
 ## Data encryption
 
 Defined as encrypting only the user's data itself (often located within the \texttt{/home} directory or on removable media like a data DVD), data encryption is the simplest and least intrusive use of disk encryption but has some significant drawbacks.
@@ -24,3 +25,6 @@ Disadvantages:
 
 
 In practice there is not always a clear line between data encryption and system encryption and many different compromises and customized setups are possible.
+
+
+# Stacked filesystem encryption vs block device encryption
