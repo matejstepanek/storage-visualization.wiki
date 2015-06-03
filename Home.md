@@ -1,1 +1,0 @@
-This wiki doesn't describe storage-visualization GUI. It tries to summarize general rules for building a storage array instead.
