@@ -1,3 +1,5 @@
+(Source: whole paragraphs from https://wiki.archlinux.org/index.php/Disk_encryption)
+
 Disk encryption ensures that files are always stored on disk in an encrypted form. The files only become available to the operating system and applications in readable form while the system is running and unlocked by a trusted user. An unauthorized person looking at the disk contents directly will only find garbled random-looking data instead of the actual files.
 
 ## Data encryption
