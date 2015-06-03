@@ -35,6 +35,8 @@ Stacked filesystem encryption solutions are implemented as a layer that stacks o
 Block device encryption methods, on the other hand, operate below the filesystem layer and make sure that everything written to a certain block device (i.e. a whole disk, or a partition, or a file acting as a virtual loop-back device) is encrypted. This means that while the block device is offline, its whole content looks like a large blob of random data, with no way of determining what kind of filesystem and data it contains. Accessing the data happens, again, by mounting the protected container (in this case the block device) to an arbitrary location in a special way.
 
 ## dm-crypt
-dm-crypt is the standard device-mapper encryption functionality provided by the Linux kernel. It can be used directly by those who like to have full control over all aspects of partition and key management. The management of dm-crypt is done with the cryptsetup userspace utility. It can be used for the following types of block-device encryption: LUKS (default), plain.
+dm-crypt is the standard device-mapper encryption functionality provided by the Linux kernel. The management of dm-crypt is done with the cryptsetup command line interface. It can be used for the following types of block-device encryption: LUKS (default), plain.
 * LUKS, used by default, is an additional convenience layer which stores all of the needed setup information for dm-crypt on the disk itself and abstracts partition and key management in an attempt to improve ease of use and cryptographic security.
 * plain dm-crypt mode, being the original kernel functionality, does not employ the convenience layer. It is more difficult to apply the same cryptographic strength with it. When doing so, longer keys (passphrases or keyfiles) are the result.
+
+LUKS is the standard for Linux block device encryption. In the following text by encryption we mean LUKS.
