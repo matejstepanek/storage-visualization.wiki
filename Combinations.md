@@ -9,4 +9,4 @@
 ## LUKS on LVM
 
 
-## LUKS on software RAID
+## LUKS on mdadm RAID
