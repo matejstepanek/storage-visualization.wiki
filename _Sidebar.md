@@ -1,7 +1,7 @@
 [[Home]]
 
 [[Encryption]]
-* [[Settings]]
+* [[Settings of LUKS]]
 * [[Combination with others]]
 
 [[LVM]]
