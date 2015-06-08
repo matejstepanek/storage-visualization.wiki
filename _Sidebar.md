@@ -1,6 +1,8 @@
 [[Home]]
 
 [[LVM]]
+* [[Thin provisioning]]
+* [[Snapshots]]
 
 [[mdadm RAID]]
 
