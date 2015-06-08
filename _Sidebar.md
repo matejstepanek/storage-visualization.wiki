@@ -8,7 +8,7 @@
 
 [[Encryption]]
 * [[dm-crypt and LUKS]]
-* [[Combinations]]
+* [[Layouts]]
 
 [[Remarks]]
 
