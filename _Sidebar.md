@@ -10,7 +10,7 @@
 
 [[Encryption]]
 * [[dm-crypt and LUKS]]
-* [[Layouts]]
+* [[Scenarios]]
 
 [[Remarks]]
 
