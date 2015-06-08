@@ -3,6 +3,7 @@
 [[LVM]]
 * [[Thin provisioning]]
 * [[Snapshots]]
+* [[Storage allocation methods]]
 * [[LVM scenarios]]
 
 [[mdadm RAID]]
