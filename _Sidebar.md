@@ -6,9 +6,9 @@
 
 [[LVM]]
 
-[[mdadm]]
+[[mdadm RAID]]
 
-[[Putting it all together]]
+[[LVM and mdadm RAID]]
 
 [[Remarks]]
 
