@@ -2,6 +2,7 @@
 
 [[Encryption]]
 * [[dm-crypt and LUKS]]
+* [[Combinations]]
 
 [[LVM]]
 
