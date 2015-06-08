@@ -3,6 +3,7 @@
 [[LVM]]
 * [[Thin provisioning]]
 * [[Snapshots]]
+* [[Scenarios]]
 
 [[mdadm RAID]]
 
