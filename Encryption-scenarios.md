@@ -7,7 +7,8 @@ This method does not allow you to span the logical volumes over multiple disks, 
 
 
 ## LUKS on LVM
-To use encryption on top of LVM, the LVM volumes are set up first and then used as the base for the encrypted partitions. This way, a mixture of encrypted and non-encrypted volumes is possible as well. Unlike LVM on LUKS, this method allows normally spanning the logical volumes over multiple disks. 
+To use encryption on top of LVM, the LVM volumes are set up first and then used as the base for the encrypted partitions. This way, a mixture of encrypted and non-encrypted volumes is possible as well. Unlike LVM on LUKS, this method allows normally spanning the logical volumes over multiple disks.
 
 
-## LUKS on mdadm RAID
+## LUKS and mdadm RAID
+
