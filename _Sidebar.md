@@ -1,9 +1,9 @@
 [[Home]]
 
 [[LVM]]
+* [[Storage allocation methods]]
 * [[Thin provisioning]]
 * [[Snapshots]]
-* [[Storage allocation methods]]
 * [[LVM scenarios]]
 
 [[mdadm RAID]]
