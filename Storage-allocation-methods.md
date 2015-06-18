@@ -16,7 +16,7 @@ Because linear volumes have no special requirements, they are the easiest to man
 ## Mirrored volumes
 LVM supports mirrored volumes, which provide fault tolerance in the event of drive failure. Unlike RAID1, there is no performance benefit - all reads and writes are delivered to a single side of the mirror. 
 
-# Thin mirrors
+###  Thin mirrors
 It is not (yet) possible to directly create a mirrored thin pool or thin volume. It is possible to create a mirrored thin pool by creating a normal mirrored logical volume and then converting the logical volume to a thin pool with lvconvert. Two logical volumes are required: one for the thin pool and one for the thin metadata; the conversion process will merge them into a single logical volume.
 
 
