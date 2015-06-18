@@ -16,10 +16,6 @@ Because linear volumes have no special requirements, they are the easiest to man
 ## Mirrored volumes
 LVM supports mirrored volumes, which provide fault tolerance in the event of drive failure. Unlike RAID1, there is no performance benefit - all reads and writes are delivered to a single side of the mirror. 
 
-**Thin mirrors**
-
-It is not (yet) possible to directly create a mirrored thin pool or thin volume. It is possible to create a mirrored thin pool by creating a normal mirrored logical volume and then converting the logical volume to a thin pool with lvconvert. Two logical volumes are required: one for the thin pool and one for the thin metadata; the conversion process will merge them into a single logical volume.
-
 ## Striping (RAID0)
 Instead of a linear volume, where multiple contiguous physical volumes are appended, it possible to create a striped or RAID0 volume for better performance. This will alternate storage allocations across the available physical volumes.
 
@@ -41,6 +37,5 @@ RAID6 is similar to RAID5, however RAID6 can survive up to two physical volume f
 ## Striping and mirroring (RAID10)
 RAID10 is a combination of RAID0 and RAID1. It is more powerful than RAID0+RAID1 as the mirroring is done at the stripe level instead of the logical volume level, and therefore the layout doesn't need to be symmetric. A RAID10 volume can tolerate at least a single missing physical volume, and possibly more.
 
-**Thin RAID**
-
+### Thin RAID
 It is not (yet) possible to create a RAID thin pool or thin volume. It is possible to create a RAID thin pool by creating a normal RAID logical volume and then converting the logical volume to a thin pool with lvconvert. Two logical volumes are required: one for the thin pool and one for the thin metadata; the conversion process will then merge them into a single logical volume.
