@@ -1,8 +1,8 @@
 LVM supports different allocation methods for storage:
 * Linear volumes (which is the default)
-* Mirrored volumes (in a more-or-less active/standby setup)
+* Mirrored volumes
 * Striping (RAID0)
-* Mirrored volumes (RAID1 - which is more an active/active setup)
+* Mirrored volumes (RAID1)
 * Striping with parity (RAID4 and RAID5)
 * Striping with double parity (RAID6)
 * Striping and mirroring (RAID10)
@@ -38,7 +38,7 @@ Stripsets with parity come in 2 flavors: RAID4 and RAID5. Under RAID4, all the p
 ## Striping with double parity (RAID6)
 RAID6 is similar to RAID5, however RAID6 can survive up to two physical volume failures, thus offering more fault tolerance than RAID5 at the expense of extra physical volumes. 
 
-## LVM RAID10
+## Striping and mirroring (RAID10)
 RAID10 is a combination of RAID0 and RAID1. It is more powerful than RAID0+RAID1 as the mirroring is done at the stripe level instead of the logical volume level, and therefore the layout doesn't need to be symmetric. A RAID10 volume can tolerate at least a single missing physical volume, and possibly more.
 
 **Thin RAID**
