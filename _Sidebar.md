@@ -6,7 +6,8 @@
 * [[Snapshots]]
 * [[LVM scenarios]]
 
-[[mdadm RAID]]
+[[RAID]]
+* [[Implementation]]
 
 [[LVM and mdadm RAID]]
 
