@@ -1,4 +1,4 @@
-# Building a storage array on Linux
+# Building a storage array
 
 This wiki doesn't describe storage-visualization GUI. It tries to summarize general rules for building a storage array.
 
