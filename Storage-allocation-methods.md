@@ -38,6 +38,9 @@ Stripsets with parity come in 2 flavors: RAID4 and RAID5. Under RAID4, all the p
 ## Striping with double parity (RAID6)
 RAID6 is similar to RAID5, however RAID6 can survive up to two physical volume failures, thus offering more fault tolerance than RAID5 at the expense of extra physical volumes. 
 
+## LVM RAID10
+RAID10 is a combination of RAID0 and RAID1. It is more powerful than RAID0+RAID1 as the mirroring is done at the stripe level instead of the logical volume level, and therefore the layout doesn't need to be symmetric. A RAID10 volume can tolerate at least a single missing physical volume, and possibly more.
+
 **Thin RAID**
 
 It is not (yet) possible to create a RAID thin pool or thin volume. It is possible to create a RAID thin pool by creating a normal RAID logical volume and then converting the logical volume to a thin pool with lvconvert. Two logical volumes are required: one for the thin pool and one for the thin metadata; the conversion process will then merge them into a single logical volume.
