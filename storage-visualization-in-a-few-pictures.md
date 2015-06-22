@@ -1,1 +1,3 @@
-file:///home/mstepane/Obr%C3%A1zky/Sn%C3%ADmek%20z%202015-06-22%2009:40:01.png
+![simple storage configuration](https://github.com/matejstepanek/storage-visualization/blob/master/wiki/simple.png)
+
+![more complex storage configuration](https://github.com/matejstepanek/storage-visualization/blob/master/wiki/complex.png)
