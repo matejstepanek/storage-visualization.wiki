@@ -1,18 +1,18 @@
-[[Home]]
+**[[Home]]**
 
-[[LVM]]
+**[[LVM]]**
 * [[Storage allocation methods]]
 * [[Thin provisioning]]
 * [[Snapshots]]
 
-[[RAID]]
+**[[RAID]]**
 * [[Implementation]]
 
-[[Encryption]]
+**[[Encryption]]**
 * [[dm-crypt and LUKS]]
 * [[Encryption scenarios]]
 
-[[Scenarios]]
+**[[Scenarios]]**
 
 
 **[[storage-visualization GUI in pictures]]**
