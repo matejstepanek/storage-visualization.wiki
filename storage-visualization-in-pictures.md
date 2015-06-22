@@ -1,4 +1,4 @@
-Check these pictures to find out what storage-visualization looks like.
+Check these pictures to find out what storage-visualization GUI looks like.
 
 ### 1) Simple storage configuration
 
