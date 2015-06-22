@@ -1,0 +1,1 @@
+zde bude porovnani
