@@ -20,4 +20,4 @@
 
 [[Questions]]
 
-[[storage-visualization in pictures]]
+[[storage-visualization GUI in pictures]]
