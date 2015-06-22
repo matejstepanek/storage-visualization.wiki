@@ -15,4 +15,4 @@
 [[Scenarios]]
 
 
-[[storage-visualization GUI in pictures]]
+**[[storage-visualization GUI in pictures]]**
