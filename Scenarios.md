@@ -1,3 +1,5 @@
+This section presents a few scenarios of storage array buildings depending on your preferences.
+
 ## 1) Scalability
 
 lvm or lvm with thin provisioning
