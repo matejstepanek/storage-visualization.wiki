@@ -4,20 +4,15 @@
 * [[Storage allocation methods]]
 * [[Thin provisioning]]
 * [[Snapshots]]
-* [[LVM scenarios]]
 
 [[RAID]]
 * [[Implementation]]
-* [[mdadm RAID]]
-
-[[LVM and mdadm RAID]]
 
 [[Encryption]]
 * [[dm-crypt and LUKS]]
 * [[Encryption scenarios]]
 
-[[Remarks]]
+[[Scenarios]]
 
-[[Questions]]
 
 [[storage-visualization GUI in pictures]]
