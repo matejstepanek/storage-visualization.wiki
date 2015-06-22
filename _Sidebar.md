@@ -1,3 +1,5 @@
+[[storage-visualization GUI in pictures]]
+
 [[Home]]
 
 [[LVM]]
@@ -13,5 +15,3 @@
 * [[Encryption scenarios]]
 
 [[Scenarios]]
-
-[[storage-visualization GUI in pictures]]
