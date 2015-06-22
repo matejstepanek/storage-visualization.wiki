@@ -7,7 +7,7 @@
 
 [[RAID]]
 * [[Implementation]]
-* [[LVM RAID vs mdadm]]
+* [[mdadm vs LVM RAID]]
 
 [[Encryption]]
 * [[dm-crypt and LUKS]]
