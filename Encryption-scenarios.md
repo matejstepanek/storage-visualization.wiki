@@ -11,4 +11,4 @@ To use encryption on top of LVM, the LVM volumes are set up first and then used 
 
 
 ## LUKS and mdadm RAID
-If you want to encrypt data in your mdadm raid array, natural way is to create mdadm raid and encrypt it. The other way (building raid on the top of encrypted disks) is not used, because of useless redundancy.
+If you want to encrypt data in your mdadm raid array, natural way is to create mdadm raid and encrypt it. The other way (building raid on the top of encrypted disks) is not used because of useless redundancy.
