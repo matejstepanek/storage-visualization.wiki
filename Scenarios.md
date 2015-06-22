@@ -1,4 +1,4 @@
-This section presents a few scenarios of storage array buildings depending on your preferences.
+This section presents a few scenarios of storage array building depending on your preferences.
 
 ## 1) Scalability
 
@@ -13,6 +13,7 @@ encrypted logical volumes vs encrypted disk
 ## 3) Performance improvement
 
 striped LV vs md raid 0
+
 
 ## 4) Data redundancy
 
