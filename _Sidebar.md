@@ -1,5 +1,3 @@
-[[storage-visualization GUI in pictures]]
-
 [[Home]]
 
 [[LVM]]
