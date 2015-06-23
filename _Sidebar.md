@@ -10,6 +10,5 @@
 
 [[Encryption]]
 * [[dm-crypt and LUKS]]
-* [[Encryption scenarios]]
 
 [[Scenarios]]
