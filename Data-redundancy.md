@@ -3,11 +3,9 @@
 RAID (redundant array of independent disks) is a common way to get data redundancy (or performance improvement).
 Software RAID can be implemented by LVM (RAID 0 and RAID 1) or by mdadm (all types of RAID). For discussion about RAID 0 possibilities see [[Performance improvement]].
 
-## LVM mirroring
-LVM-RAID is actually mdraid under the covers. It basically works by creating two logical volumes per RAID device (one for data, called "rimage"; one for metadata, called "rmeta"). It then passes those off to the existing mdraid drivers. So things like handling disk read errors, I/O load balancing, etc. should be fairly mature.
+## mdadm vs LVM RAID
+LVM RAID is actually mdraid under the covers. It basically works by creating two logical volumes per RAID device (one for data, called "rimage"; one for metadata, called "rmeta"). It then passes those off to the existing mdraid drivers. So things like handling disk read errors, I/O load balancing, etc. should be fairly mature.
 
-Current versions of LVM-RAID do not support shrinking (lvreduce) a RAID logical volume. Nor do they support changing the number of disks or RAID level (lvconvert gives an error message saying not supported yet). lvextend does work, and can even grow RAID levels that mdraid only recently gained support for, such as RAID10. In my experience, extending LVs is much more common than reducing them, so that's actually reasonable.
+Current versions of LVM RAID do not support shrinking (lvreduce) a RAID logical volume. Nor do they support changing the number of disks or RAID level (lvconvert gives an error message saying not supported yet). lvextend does work, and can even grow RAID levels that mdraid only recently gained support for, such as RAID 10. Extending LVs is much more common than reducing them, so that's actually reasonable.
 
 Some other mdraid features aren't present, and especially you can't customize all the options you can in with mdadm.
-
-## mdadm RAID 1
