@@ -13,4 +13,6 @@ One way to achieve data striping is to use mdadm RAID 0. There are two terms tha
 
 RAID-0 can, in many cases, help IO performance because of the data striping (parallelism). If the data is smaller than the stripe size (chunk size) then it will be written to only one disk not taking advantage of the striping. But if the data size is greater than the stripe size, then read/write performance should increase because of the ability to use more than one disk for a read or write. Increasing the stripe width adds more disks and can improve read/write performance if the stripe size (chunk size) is greater than the data size.
 
+doporuceni chunk size!!!!!!!!!!
+
 ## striped logical volume
