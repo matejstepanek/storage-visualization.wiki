@@ -8,4 +8,4 @@ LVM RAID is actually mdraid under the covers. It basically works by creating two
 
 Current versions of LVM RAID do not support shrinking (lvreduce) a RAID logical volume. Nor do they support changing the number of disks or RAID level (lvconvert gives an error message saying not supported yet). lvextend does work, and can even grow RAID levels that mdraid only recently gained support for, such as RAID 10. Extending LVs is much more common than reducing them, so that's actually reasonable.
 
-Some other mdraid features aren't present, and especially you can't customize all the options you can in with mdadm.
+Some other mdraid features aren't present, and especially you can't customize all the options you can in with mdadm. That's why mdadm RAID and LVM on the top of that would be a recommended solution.
