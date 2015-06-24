@@ -38,14 +38,3 @@ In the case of mdadm and software RAID 0 on Linux, you cannot grow a RAID 0 grou
 However with LVM you can easily grow a logical volume. But you cannot use stripe mapping to add a drive to an existing striped logical volume because you can’t interleave the existing stripes with the new stripes.
 
 Despite not being able to maintain a striped mapping in LVM, you can easily add space to a striped logical volume.
-
-This article, written by the original developers of LVM for Linux, present four advantages of LVM.
-
-
-        Logical volumes can be resized while they are mounted and accessible by the database or file system, removing the downtime associated with adding or deleting storage from a Linux server
-        Data from one (potentially faulty or damaged) physical device may be relocated to another device that is newer, faster or more resilient, while the original volume remains online and accessible
-        Logical volumes can be constructed by aggregating physical devices to increase performance (via disk striping) or redundancy (via disk mirroring and I/O multipathing)
-        Logical volume snapshots can be created to represent the exact state of the volume at a certain point-in-time, allowing accurate backups to proceed simultaneously with regular system operation
-
-
-These four advantages point to the fact that LVM is designed for ease of management rather than performance.
