@@ -12,7 +12,7 @@
 * [[dm-crypt and LUKS]]
 
 [[Scenarios]]
-* [[Scalability]]
+* [[Flexibility]]
 * [[Performance improvement]]
 * [[Data redundancy]]
 * [[Encryption scenarios]]
