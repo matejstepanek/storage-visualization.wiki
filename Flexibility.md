@@ -10,5 +10,5 @@ With gparted you can expand and shrink partitions, but only if they are not in u
 LVM can move a partition while it is in use and will not corrupt your data if it is interrupted. If your system crashes or loses power during the move, you can simply restart it after rebooting and it will finish normally. One reason you might want to move is to replace an old disk with a new, larger one. You can migrate the system to the new disk while using it and then remove the old one. 
 
 
-## LVM thin provisioning
+### LVM thin provisioning
 Thin provisioning gives you even more freedom in data organization. Thin logical volume within a pool can be "over-committed": its presented size can be larger than the allocated size - it can even be larger than the pool itself. Just like a sparse file, the extents are allocated as the block device gets populated.
