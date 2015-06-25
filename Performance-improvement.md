@@ -1,4 +1,4 @@
-(Source: http://www.linux-mag.com/id/7582/)
+(Source: http://www.linux-mag.com/id/7582/, http://www.computerweekly.com/RAID-chunk-size-the-key-to-RAID-striping-performance)
 
 Data striping is a commonly used technique for improving performance. It breaks data into pieces that are assigned to various physical devices, usually storage devices, in a round-robin fashion. One of the reasons that this concept was developed is that processors are capable of generating IO (reads and writes) much faster than the storage device can store or recall it. But if you can split the data among multiple storage devices then you can perhaps improve IO performance.
 
@@ -12,7 +12,13 @@ One way to achieve data striping is to use mdadm RAID 0. There are two terms tha
 RAID 0 can in many cases help IO performance because of the data striping. If the data is smaller than the chunk size then it will be written to only one disk not taking advantage of the striping. But if the data size is greater than the chunk size, then read/write performance should increase because of the ability to use more than one disk for a read or write. Increasing the stripe width adds more disks and can improve read/write performance if the chunk size is greater than the data size.
 
 ### Chunk size
-When striping data across drives, you need to be sure that data is being spread across them evenly and that the size of data written to each disk is of optimum size for the type of file you're working with. The piece of a stripe that's written to each drive is called a chunk; you can control chunk size in storage subsystem management software.
+When striping data across drives, you need to be sure that data is being spread across them evenly and that the size of data written to each disk is of optimum size for the type of file you're working with. The piece of a stripe that's written to each drive is called a chunk.
+
+The RAID chunk size should suit the I/O characteristics of the data you're working with. The key here is the size of the average I/O request you're going to place on the RAID array; as a rule of thumb, if you want big I/O requests, you should opt for smaller RAID chunk sizes, and if I/O will be small, you should go for larger chunks.
+
+For example, if your business works with lots of video or large image files, you will want to ensure maximum throughput. That means you will need to spread data across individual drives as much as possible. For this use case smaller RAID chunk sizes (for example, 512 bytes -- one block -- to 8 KB) fit the bill because you want to take data from one drive while the others seek the next chunks to be read.
+
+At the other extreme in terms of use cases would be running a database in which the amount of data read on each operation is small, say, up to 4 KB. Here you want a single I/O to be dealt with by one drive with one seek action rather than be spilt between more than one drive and multiple seeks. So, for use cases such as databases and email servers, you should go for a bigger RAID chunk size, say, 64 KB or larger.
 
 ## LVM striping
 ![LVM striping image](https://github.com/matejstepanek/storage-visualization/blob/master/wiki/striping.png)
