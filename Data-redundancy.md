@@ -1,7 +1,7 @@
 (Source: http://unix.stackexchange.com/a/182503)
-
+!!!!!!! upravit, doplnit
 RAID (redundant array of independent disks) is a common way to get data redundancy (or performance improvement).
-Software RAID can be implemented by LVM (RAID 0 and RAID 1) or by mdadm (all types of RAID). For discussion about RAID 0 possibilities see [[Performance improvement]].
+Software RAID can be implemented by LVM or by mdadm. For discussion about RAID 0 possibilities see [[Performance improvement]].
 
 ## mdadm vs LVM RAID
 LVM RAID is actually mdraid under the covers. It basically works by creating two logical volumes per RAID device (one for data, called "rimage"; one for metadata, called "rmeta"). It then passes those off to the existing mdraid drivers. So things like handling disk read errors, I/O load balancing, etc. should be fairly mature.
