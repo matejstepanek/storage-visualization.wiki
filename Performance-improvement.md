@@ -15,6 +15,7 @@ doporuceni chunk size!!!!!!!!!!
 
 ## LVM striping
 ![LVM striping image](https://github.com/matejstepanek/storage-visualization/blob/master/wiki/striping.png)
+
 Striped mapping maps the physical volumes (typically the drives) to the logical volume that is then used as the basis of the file system. LVM takes the first few stripes from the first physical volume (PV0) and maps them to the first stripes on the logical volume (LV0). Then it takes the first few stripes from the next physical volume (PV1) and maps them to the next stripes in LV0. The next stripes are taken from PV0 and mapped to LV0 and so on until the stripes on PV0 and PV1 are all allocated to the logical volume LV0.
 
 The advantage of the striped mapping is similar to RAID 0. When data is read from or written to the file system and if the data is large enough, it spans multiple stripes so that both physical devices can be used, improving performance.
