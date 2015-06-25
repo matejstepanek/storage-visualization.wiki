@@ -7,11 +7,12 @@ The process is very simple. In the case of a write function, the incoming data i
 ## mdadm RAID 0
 One way to achieve data striping is to use mdadm RAID 0. There are two terms that help define the properties of RAID 0:
 * Stripe Width - This is the number of stripes that can be read to or written from, at the same time. Very simply, this is the number of drives used in the RAID 0 group.
-* Stripe Size - The phrase refers to the size of the stripes on each drive. The phrases block size, chunk size, stripe length or granularity will sometimes be used in place of stripe size but they are all equivalent.
+* Chunk Size - The phrase refers to the size of the stripes on each drive. The phrases block size, stripe size, stripe length or granularity will sometimes be used in place of chunk size but they are all equivalent.
 
-RAID 0 can in many cases help IO performance because of the data striping. If the data is smaller than the stripe size (chunk size) then it will be written to only one disk not taking advantage of the striping. But if the data size is greater than the stripe size, then read/write performance should increase because of the ability to use more than one disk for a read or write. Increasing the stripe width adds more disks and can improve read/write performance if the stripe size (chunk size) is greater than the data size.
+RAID 0 can in many cases help IO performance because of the data striping. If the data is smaller than the chunk size then it will be written to only one disk not taking advantage of the striping. But if the data size is greater than the chunk size, then read/write performance should increase because of the ability to use more than one disk for a read or write. Increasing the stripe width adds more disks and can improve read/write performance if the chunk size is greater than the data size.
 
-doporuceni chunk size!!!!!!!!!!
+### Chunk size
+When striping data across drives, you need to be sure that data is being spread across them evenly and that the size of data written to each disk is of optimum size for the type of file you're working with. The piece of a stripe that's written to each drive is called a chunk; you can control chunk size in storage subsystem management software.
 
 ## LVM striping
 ![LVM striping image](https://github.com/matejstepanek/storage-visualization/blob/master/wiki/striping.png)
