@@ -5,5 +5,5 @@ LVM (Logical Volume Manager) allows administrators to create meta devices that p
 Physical volumes can be partitions, whole SATA hard drives grouped as JBOD (Just a Bunch Of Disks), RAID systems, iSCSI, Fibre Channel, eSATA etc.
 
 <br>
-Image: simple lvm configuration
+Image: simple LVM configuration
 ![example of lvm storage configuration](https://github.com/matejstepanek/storage-visualization/blob/master/wiki/lvm_example.png)
