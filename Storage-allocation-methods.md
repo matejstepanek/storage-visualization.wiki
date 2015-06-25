@@ -24,7 +24,7 @@ A thin pool can be striped like any other logical volume. All the thin volumes c
 It is not possible to stripe an existing volume, nor reshape the stripes across more/less physical volumes, nor to convert to a different RAID level/linear volume. A stripe set can be mirrored. It is possible to extend a stripe set across additional physical volumes, but they must be added in multiples of the original stripe set (which will effectively linearly append a new stripe set). 
 
 ## Mirroring (RAID 1)
-Unlike RAID 0, which is striping, RAID 1 is mirroring, but implemented differently than the original LVM mirror. Under RAID 1, reads are spread out across physical volumes, improving performance. RAID 1 mirror failures do not cause I/O to block because LVM does not need to break it on write. 
+RAID 1 is mirroring, but implemented differently than the original LVM mirror. Under RAID 1, reads are spread out across physical volumes, improving performance. RAID 1 mirror failures do not cause I/O to block because LVM does not need to break it on write. 
 
 ## Striping with parity (RAID 4 and RAID 5)
 RAID 0 is not fault-tolerant - if any of the physical volumes fail then the logical volume is unusable. By adding a parity stripe to RAID 0 the logical volume can still function if a physical volume is missing. A new physical volume can then be added to restore fault tolerance.
