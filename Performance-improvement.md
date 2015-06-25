@@ -25,9 +25,9 @@ The advantage of the striped mapping is similar to RAID 0. When data is read fro
 ## Contrasting mdadm RAID 0 and LVM striping
 From the previous discussions it is obvious that both RAID 0 and LVM achieve improved performance because of data striping across multiple storage devices. So in that respect they are the same. However LVM and RAID are used for different purposes, and in many cases are used together. Let’s look at both techniques from different perspectives.
 
-The size (capacity) of a RAID 0 group is computed from the smallest disk size among the disks in the group, multiplied by the number of drives in the group. For example, if you have two drives where one drive is 250GB in size and the second drive is 200GB, then the RAID-0 group is 400GB in size, not 450GB. So RAID-0 does not allow you to use the entire space of each drive if they are different sizes.
+The size (capacity) of a RAID 0 group is computed from the smallest disk size among the disks in the group, multiplied by the number of drives in the group. For example, if you have two drives where one drive is 250 GB in size and the second drive is 200 GB, then the RAID 0 group is 400 GB in size, not 450 GB. So RAID 0 does not allow you to use the entire space of each drive if they are different sizes.
 
-On the other hand, LVM allows you to combine all of the space in all of the drives into a single virtual space. You can use stripe mapping across the drives as you would in RAID 0, with the capacity being the same as RAID 0. However LVM allows you to also use the remaining space for additional volume groups (VGs).
+On the other hand, LVM allows you to combine all of the space in all of the drives into a single virtual space. You can use stripe mapping across the drives as you would in RAID 0, with the capacity being the same as RAID 0. However LVM allows you to also use the remaining space for additional logical volumes.
 
 In the case of mdadm RAID 0 on Linux, you cannot grow a RAID 0 group. You can only grow a RAID 1, RAID 5, or RAID 6 array. This means that you can’t add drives to an existing RAID 0 group without having to rebuild the entire RAID group but having to restore all the data from a backup.
 
